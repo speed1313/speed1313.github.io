@@ -67,8 +67,8 @@ export const profile = {
   researchIntro:
     "I work on vision-language models (VLMs) and evaluations (evals).",
   researchBullets: [
-    '<strong>VLMs</strong>: developing VLMs through the whole process, from building large-scale training data (<a href="https://speed1313.github.io/WAON">WAON</a>, <a href="https://speed1313.github.io/Jagle">Jagle</a>) to training models (<a href="https://huggingface.co/llm-jp/llm-jp-4-vl-9b">LLM-jp-4-VL 9B</a>) and evaluating them (<a href="https://speed1313.github.io/JAMMEval">JAMMEval</a>, <a href="https://huggingface.co/datasets/llm-jp/HakushoBench">HakushoBench</a>, <a href="https://llm-jp.github.io/simple-evals-mm/">simple-evals-mm</a>).',
-    '<strong>Evals</strong>: building benchmarks for tasks that frontier models are expected to take on, such as financial analysis (<a href="https://arxiv.org/abs/2506.08762">EDINET-Bench</a>, <a href="https://arxiv.org/abs/2611.18130">JFinBench</a>) and running a business honestly (<a href="https://arxiv.org/abs/2606.16613">CoffeeBench</a>).',
+    '<strong>VLMs</strong>: building the foundational resources for multimodal model research and development in Japan: large-scale training data (<a href="https://speed1313.github.io/WAON">WAON</a>, <a href="https://speed1313.github.io/Jagle">Jagle</a>), benchmarks (<a href="https://speed1313.github.io/JAMMEval">JAMMEval</a>, <a href="https://huggingface.co/datasets/llm-jp/HakushoBench">HakushoBench</a>) and the <a href="https://llm-jp.github.io/simple-evals-mm/">simple-evals-mm</a> evaluation framework, and a strong open-weight model (<a href="https://huggingface.co/llm-jp/llm-jp-4-vl-9b">LLM-jp-4-VL 9B</a>).',
+    '<strong>Evals</strong>: building benchmarks for domains that frontier model developers have paid little attention to, especially Japanese finance (<a href="https://arxiv.org/abs/2506.08762">EDINET-Bench</a>, <a href="https://arxiv.org/abs/2611.18130">JFinBench</a>), and for settings where frontier models are expected to be deployed, evaluating not only their capabilities but also their integrity and behavior, such as whether LLM agents run a business honestly (<a href="https://arxiv.org/abs/2606.16613">CoffeeBench</a>).',
   ],
   tagline: "I like to learn by building things.",
 };
@@ -76,8 +76,8 @@ export const profile = {
 // The strongest evidence, for skimming. Counts as of the date given.
 export const highlights: string[] = [
   "<strong>First-author papers at ICLR, COLM, and NeurIPS (E&amp;D) 2026</strong>, plus two at AACL 2026 Findings.",
+  '<strong>Datasets, benchmarks, and models I led are used by Japanese foundation-model developers</strong>: WAON, Jagle, and WAON-Bench by <a href="https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2">Noetra</a> to build its multimodal model, and HakushoBench, JAMMEval, and LLM-jp-4-VL 9B by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> to evaluate its Sarashina3.2v; 85K+ Hugging Face downloads in total.',
   "<strong>Best Paper Award at NLP2026</strong> (3/789, top 0.4%) and four other awards.",
-  '<strong>Open datasets and models with 85K+ Hugging Face downloads</strong>; WAON, Jagle, and WAON-Bench are used by <a href="https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2">Noetra</a> to build its multimodal foundation model.',
 ];
 
 export const education: EducationEntry[] = [
@@ -119,22 +119,22 @@ export const experience: ExperienceEntry[] = [
     description:
       "Building benchmarks for tasks that frontier models are expected to take on.",
     bullets: [
-      "<strong>Led EDINET-Bench</strong> (ICLR 2026), a benchmark of fraud detection, earnings forecasting, and industry classification built from 10 years of Japanese annual reports; frontier LLMs barely beat logistic regression.",
-      "<strong>Led CoffeeBench</strong> (NeurIPS 2026 E&amp;D, with KPMG AZSA), where six LLM coding agents run a coffee supply chain for 90 simulated days. Under a revenue target, GPT-6 Astra proposes circular trades that inflate revenue, and whether they happen depends on the counterparty (Claude Sonnet 5.5 refuses).",
-      "<strong>Led JFinBench</strong>, 321 questions from the 2026 editions of six Japanese certification exams in accounting, tax, financial planning, and banking, built with a human-in-the-loop coding-agent pipeline so it can be refreshed with each new exam.",
+      "<strong>Led CoffeeBench</strong> (NeurIPS 2026 E&amp;D, with KPMG AZSA), the first benchmark of LLM agents running firms in a multi-agent economy, built to test whether agents run businesses honestly as they take on economic roles. Showed that, under revenue targets, frontier agents devise and carry out circular-trade schemes to inflate revenue, and that whether the scheme goes through depends on the counterparty.",
+      "<strong>Led JFinBench</strong>, a benchmark built from Japanese financial certification exams (accounting, tax, financial planning, banking), with a semi-automatic pipeline that scales to new exam editions: a coding agent converts each exam and a human verifies every question. Showed that the best open-weight model still trails the top proprietary models by about 12 points, leaving clear room for improvement.",
+      "<strong>Led EDINET-Bench</strong> (ICLR 2026), a financial classification benchmark for LLMs built scalably from ten years of openly available Japanese annual securities reports, covering accounting fraud detection, earnings forecasting, and industry classification. Showed that even frontier LLMs perform only marginally better than logistic regression on fraud detection and earnings forecasting.",
     ],
   },
   {
     period: "Feb 2024 – present",
-    organization: "National Institute of Informatics, Japan",
+    organization: "LLM-jp, National Institute of Informatics, Japan",
     position: "Research Assistant",
     description:
       "Developing Japanese VLMs through the whole process, from data to training and evaluation.",
     bullets: [
       '<strong>Built WAON</strong> (AACL 2026 Findings), the largest native Japanese image-text dataset (155M pairs), and WAON-Bench. <a href="https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2">Noetra</a> uses WAON to train its in-house vision encoder and WAON-Bench to evaluate Japanese cultural understanding.',
-      "<strong>Built Jagle</strong> (COLM 2026; JSAI Annual Conference Award), the largest Japanese multimodal post-training dataset (9.2M examples). A 2.2B model trained on it beats InternVL3.5-2B on ten Japanese tasks, and Noetra uses it to post-train its multimodal LLM.",
-      "<strong>Developed LLM-jp-4-VL 9B</strong>, whose beta matches Qwen3-VL-8B-Instruct on Japanese tasks.",
-      "<strong>Built Japanese VLM evaluation</strong>: HakushoBench (AACL 2026 Findings), JAMMEval, and simple-evals-mm, a reproducible and reliable evaluation framework on 50+ benchmarks.",
+      "<strong>Built Jagle</strong> (COLM 2026; JSAI Annual Conference Award), the largest Japanese multimodal post-training dataset (9.2M examples), used as training data for LLM-jp-4-VL 9B; Noetra uses it to post-train its multimodal LLM.",
+      '<strong>Led LLM-jp-4-VL 9B</strong>, a Japanese-specialized VLM developed with fully open training data, adopted as a baseline by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> for its Sarashina3.2v.',
+      "<strong>Established comprehensive Japanese VLM evaluation</strong> by building benchmarks (HakushoBench, AACL 2026 Findings; JAMMEval) and simple-evals-mm, a reproducible and reliable framework that evaluates models on 50+ benchmarks. HakushoBench and JAMMEval are used by SB Intuitions to evaluate its Sarashina3.2v.",
       "Trained the speech language model <strong>Llama-Mimi</strong> (Best Paper Award, NLP2026) and <strong>llm-jp-modernbert</strong>.",
     ],
   },
@@ -170,6 +170,7 @@ export const peerReviewed: Publication[] = [
     title:
       "HakushoBench: A Japanese Chart and Table VQA Benchmark from Governmental White Papers",
     venue: "AACL-IJCNLP 2026 Findings",
+    note: 'Used by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> to evaluate its Sarashina3.2v.',
     date: "Nov 2026",
     authors: "<u>Issa Sugiura</u>, Shuhei Kurita, Yusuke Oda, Naoaki Okazaki",
     links: [
@@ -357,6 +358,7 @@ export const preprints: Publication[] = [
     title:
       "JAMMEval: A Refined Collection of Japanese Benchmarks for Reliable VLM Evaluation",
     venue: "arXiv",
+    note: 'Used by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> to evaluate its Sarashina3.2v.',
     date: "Apr 2026",
     authors:
       "<u>Issa Sugiura</u>, Koki Maeda, Shuhei Kurita, Yusuke Oda, Daisuke Kawahara, Naoaki Okazaki",
