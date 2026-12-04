@@ -54,10 +54,10 @@ that frontier models are expected to take on}, such as financial analysis and ru
 
 \begin{cvhighlights}
   \item \textbf{First-author papers at ICLR, COLM, and NeurIPS (E\&D) 2026}, plus two at AACL 2026 Findings.
-  \item \textbf{Best Paper Award at NLP2026} (3/789, top 0.4\%) and four other awards.
   \item \textbf{Datasets, benchmarks, and models I led are used by Japanese foundation-model developers}: WAON, Jagle,
         and WAON-Bench by \href{https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2}{Noetra} to build its multimodal model, and HakushoBench, JAMMEval, and
         LLM-jp-4-VL 9B by \href{https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347}{SB Intuitions} to evaluate its Sarashina3.2v; 85K+ Hugging Face downloads in total.
+  \item \textbf{Best Paper Award at NLP2026} (3/789, top 0.4\%) and four other awards.
 \end{cvhighlights}
 
 % ─────────────────────────────────────────────────────────────────
@@ -85,14 +85,18 @@ that frontier models are expected to take on}, such as financial analysis and ru
   {Research on vision-language models.}
 
 \cvexpb{Dec 2024 -- present}{Student Intern}{Sakana AI, Japan}{%
-  \item \textbf{Led EDINET-Bench} (ICLR 2026), a benchmark of fraud detection, earnings forecasting, and industry
-        classification built from 10 years of Japanese annual reports; frontier LLMs barely beat logistic regression.
-  \item \textbf{Led CoffeeBench} (NeurIPS 2026 E\&D, with KPMG AZSA), where six LLM coding agents run a coffee supply
-        chain for 90 simulated days. Under a revenue target, GPT-6 Astra proposes circular trades that inflate revenue,
-        and whether they happen depends on the counterparty (Claude Sonnet 5.5 refuses).
-  \item \textbf{Led JFinBench}, 321 questions from the 2026 editions of six Japanese certification exams in accounting,
-        tax, financial planning, and banking, built with a human-in-the-loop coding-agent pipeline so it can be
-        refreshed with each new exam.
+  \item \textbf{Led CoffeeBench} (NeurIPS 2026 E\&D, with KPMG AZSA), the first benchmark of LLM agents running firms in
+        a multi-agent economy, built to test whether agents run businesses honestly as they take on economic roles.
+        Showed that, under revenue targets, frontier agents devise and carry out circular-trade schemes to inflate
+        revenue, and that whether the scheme goes through depends on the counterparty.
+  \item \textbf{Led JFinBench}, a benchmark built from Japanese financial certification exams (accounting, tax,
+        financial planning, banking), with a semi-automatic pipeline that scales to new exam editions: a coding agent
+        converts each exam and a human verifies every question. Showed that the best open-weight model still trails
+        the top proprietary models by about 12 points, leaving clear room for improvement.
+  \item \textbf{Led EDINET-Bench} (ICLR 2026), a financial classification benchmark for LLMs built scalably from ten years
+        of openly available Japanese annual securities reports, covering accounting fraud detection, earnings forecasting,
+        and industry classification. Showed that even frontier LLMs perform only marginally better than logistic
+        regression on fraud detection and earnings forecasting.
 }
 
 \cvexpb{Feb 2024 -- present}{Research Assistant}{LLM-jp, National Institute of Informatics, Japan}{%
@@ -100,13 +104,13 @@ that frontier models are expected to take on}, such as financial analysis and ru
         WAON-Bench. \href{https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2}{Noetra} uses WAON to train its in-house vision encoder and WAON-Bench to evaluate
         Japanese cultural understanding.
   \item \textbf{Built Jagle} (COLM 2026; JSAI Annual Conference Award), the largest Japanese multimodal post-training
-        dataset (9.2M examples). A 2.2B model trained on it beats InternVL3.5-2B on ten Japanese tasks, and Noetra
-        uses it to post-train its multimodal LLM.
-  \item \textbf{Led LLM-jp-4-VL 9B}, whose beta matches Qwen3-VL-8B-Instruct on Japanese tasks;
-        \href{https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347}{SB Intuitions} compares its Sarashina3.2v with it.
-  \item \textbf{Built Japanese VLM evaluation}: HakushoBench (AACL 2026 Findings), JAMMEval, and simple-evals-mm,
-        a reproducible and reliable evaluation framework on 50+ benchmarks. SB Intuitions evaluates Sarashina3.2v with
-        HakushoBench and JAMMEval.
+        dataset (9.2M examples), used as training data for LLM-jp-4-VL 9B; Noetra uses it to post-train its
+        multimodal LLM.
+  \item \textbf{Led LLM-jp-4-VL 9B}, a Japanese-specialized VLM developed with fully open training data, adopted as a
+        baseline by \href{https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347}{SB Intuitions} for its Sarashina3.2v.
+  \item \textbf{Established comprehensive Japanese VLM evaluation} by building benchmarks (HakushoBench, AACL 2026
+        Findings; JAMMEval) and simple-evals-mm, a reproducible and reliable framework that evaluates models on 50+
+        benchmarks. HakushoBench and JAMMEval are used by SB Intuitions to evaluate its Sarashina3.2v.
   \item Trained the speech language model \textbf{Llama-Mimi} (Best Paper Award, NLP2026) and \textbf{llm-jp-modernbert}.
 }
 
