@@ -77,7 +77,7 @@ export const profile = {
 export const highlights: string[] = [
   "<strong>First-author papers at ICLR, COLM, and NeurIPS (E&amp;D) 2026</strong>, plus two at AACL 2026 Findings.",
   "<strong>Best Paper Award at NLP2026</strong> (3/789, top 0.4%) and four other awards.",
-  '<strong>Open datasets and models with 85K+ Hugging Face downloads</strong>; WAON, Jagle, and WAON-Bench are used by <a href="https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2">Noetra</a> to build its multimodal foundation model.',
+  '<strong>Datasets, benchmarks, and models I led are used by Japanese foundation-model developers</strong>: WAON, Jagle, and WAON-Bench by <a href="https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2">Noetra</a> to build its multimodal model, and HakushoBench, JAMMEval, and LLM-jp-4-VL 9B by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> to evaluate its Sarashina3.2v; 85K+ Hugging Face downloads in total.',
 ];
 
 export const education: EducationEntry[] = [
@@ -126,15 +126,15 @@ export const experience: ExperienceEntry[] = [
   },
   {
     period: "Feb 2024 – present",
-    organization: "National Institute of Informatics, Japan",
+    organization: "LLM-jp, National Institute of Informatics, Japan",
     position: "Research Assistant",
     description:
       "Developing Japanese VLMs through the whole process, from data to training and evaluation.",
     bullets: [
       '<strong>Built WAON</strong> (AACL 2026 Findings), the largest native Japanese image-text dataset (155M pairs), and WAON-Bench. <a href="https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2">Noetra</a> uses WAON to train its in-house vision encoder and WAON-Bench to evaluate Japanese cultural understanding.',
       "<strong>Built Jagle</strong> (COLM 2026; JSAI Annual Conference Award), the largest Japanese multimodal post-training dataset (9.2M examples). A 2.2B model trained on it beats InternVL3.5-2B on ten Japanese tasks, and Noetra uses it to post-train its multimodal LLM.",
-      "<strong>Developed LLM-jp-4-VL 9B</strong>, whose beta matches Qwen3-VL-8B-Instruct on Japanese tasks.",
-      "<strong>Built Japanese VLM evaluation</strong>: HakushoBench (AACL 2026 Findings), JAMMEval, and simple-evals-mm, a reproducible and reliable evaluation framework on 50+ benchmarks.",
+      '<strong>Led LLM-jp-4-VL 9B</strong>, whose beta matches Qwen3-VL-8B-Instruct on Japanese tasks; <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> compares its Sarashina3.2v with it.',
+      "<strong>Built Japanese VLM evaluation</strong>: HakushoBench (AACL 2026 Findings), JAMMEval, and simple-evals-mm, a reproducible and reliable evaluation framework on 50+ benchmarks. SB Intuitions evaluates Sarashina3.2v with HakushoBench and JAMMEval.",
       "Trained the speech language model <strong>Llama-Mimi</strong> (Best Paper Award, NLP2026) and <strong>llm-jp-modernbert</strong>.",
     ],
   },
@@ -170,6 +170,7 @@ export const peerReviewed: Publication[] = [
     title:
       "HakushoBench: A Japanese Chart and Table VQA Benchmark from Governmental White Papers",
     venue: "AACL-IJCNLP 2026 Findings",
+    note: 'Used by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> to evaluate its Sarashina3.2v.',
     date: "Nov 2026",
     authors: "<u>Issa Sugiura</u>, Shuhei Kurita, Yusuke Oda, Naoaki Okazaki",
     links: [
@@ -357,6 +358,7 @@ export const preprints: Publication[] = [
     title:
       "JAMMEval: A Refined Collection of Japanese Benchmarks for Reliable VLM Evaluation",
     venue: "arXiv",
+    note: 'Used by <a href="https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347">SB Intuitions</a> to evaluate its Sarashina3.2v.',
     date: "Apr 2026",
     authors:
       "<u>Issa Sugiura</u>, Koki Maeda, Shuhei Kurita, Yusuke Oda, Daisuke Kawahara, Naoaki Okazaki",

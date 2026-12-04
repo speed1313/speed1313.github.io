@@ -16,7 +16,7 @@
 % ─────────────────────────────────────────────────────────────────
 %  LAST UPDATED
 % ─────────────────────────────────────────────────────────────────
-\hfill{\footnotesize\color{cvgray}Last updated: Nov 2026}\par\vspace{-6pt}
+\hfill{\footnotesize\color{cvgray}Last updated: Dec 2026}\par\vspace{-6pt}
 
 % ─────────────────────────────────────────────────────────────────
 %  HEADER
@@ -55,8 +55,9 @@ that frontier models are expected to take on}, such as financial analysis and ru
 \begin{cvhighlights}
   \item \textbf{First-author papers at ICLR, COLM, and NeurIPS (E\&D) 2026}, plus two at AACL 2026 Findings.
   \item \textbf{Best Paper Award at NLP2026} (3/789, top 0.4\%) and four other awards.
-  \item \textbf{Open datasets and models with 85K+ Hugging Face downloads}; WAON, Jagle, and WAON-Bench are used by
-        \href{https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2}{Noetra} to build its multimodal foundation model.
+  \item \textbf{Datasets, benchmarks, and models I led are used by Japanese foundation-model developers}: WAON, Jagle,
+        and WAON-Bench by \href{https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2}{Noetra} to build its multimodal model, and HakushoBench, JAMMEval, and
+        LLM-jp-4-VL 9B by \href{https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347}{SB Intuitions} to evaluate its Sarashina3.2v; 85K+ Hugging Face downloads in total.
 \end{cvhighlights}
 
 % ─────────────────────────────────────────────────────────────────
@@ -94,16 +95,18 @@ that frontier models are expected to take on}, such as financial analysis and ru
         refreshed with each new exam.
 }
 
-\cvexpb{Feb 2024 -- present}{Research Assistant}{National Institute of Informatics, Japan}{%
+\cvexpb{Feb 2024 -- present}{Research Assistant}{LLM-jp, National Institute of Informatics, Japan}{%
   \item \textbf{Built WAON} (AACL 2026 Findings), the largest native Japanese image-text dataset (155M pairs), and
         WAON-Bench. \href{https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2}{Noetra} uses WAON to train its in-house vision encoder and WAON-Bench to evaluate
         Japanese cultural understanding.
   \item \textbf{Built Jagle} (COLM 2026; JSAI Annual Conference Award), the largest Japanese multimodal post-training
         dataset (9.2M examples). A 2.2B model trained on it beats InternVL3.5-2B on ten Japanese tasks, and Noetra
         uses it to post-train its multimodal LLM.
-  \item \textbf{Developed LLM-jp-4-VL 9B}, whose beta matches Qwen3-VL-8B-Instruct on Japanese tasks.
+  \item \textbf{Led LLM-jp-4-VL 9B}, whose beta matches Qwen3-VL-8B-Instruct on Japanese tasks;
+        \href{https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347}{SB Intuitions} compares its Sarashina3.2v with it.
   \item \textbf{Built Japanese VLM evaluation}: HakushoBench (AACL 2026 Findings), JAMMEval, and simple-evals-mm,
-        a reproducible and reliable evaluation framework on 50+ benchmarks.
+        a reproducible and reliable evaluation framework on 50+ benchmarks. SB Intuitions evaluates Sarashina3.2v with
+        HakushoBench and JAMMEval.
   \item Trained the speech language model \textbf{Llama-Mimi} (Best Paper Award, NLP2026) and \textbf{llm-jp-modernbert}.
 }
 
@@ -129,7 +132,7 @@ that frontier models are expected to take on}, such as financial analysis and ru
   {\publink{\paperlogo}{Paper}{https://arxiv.org/abs/2609.04298}
    \publink{\faGithub}{Code}{https://github.com/harbor-framework/harbor}}
 
-\cvpub
+\cvpub[Used by SB Intuitions to evaluate its Sarashina3.2v]
   {HakushoBench: A Japanese Chart and Table VQA Benchmark from Governmental White Papers}
   {\self{I. Sugiura}, S. Kurita, Y. Oda, N. Okazaki}
   {AACL-IJCNLP 2026 Findings}
@@ -216,7 +219,7 @@ that frontier models are expected to take on}, such as financial analysis and ru
   {\publink{\paperlogo}{Paper}{https://arxiv.org/abs/2610.23470}
    \publink{\faGithub}{Code}{https://github.com/SakanaAI/qd-rec}}
 
-\cvpub
+\cvpub[Used by SB Intuitions to evaluate its Sarashina3.2v]
   {JAMMEval: A Refined Collection of Japanese Benchmarks for Reliable VLM Evaluation}
   {\self{I. Sugiura}, K. Maeda, S. Kurita, Y. Oda, D. Kawahara, N. Okazaki}
   {arXiv, Apr 2026}
