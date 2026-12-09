@@ -119,7 +119,7 @@ export const experience: ExperienceEntry[] = [
     description:
       "Building benchmarks for tasks that frontier models are expected to take on.",
     bullets: [
-      "<strong>Led CoffeeBench</strong> (NeurIPS 2026 E&amp;D, with KPMG AZSA), the first benchmark of LLM agents running firms in a multi-agent economy, built to test whether agents run businesses honestly as they take on economic roles. Showed that, under revenue targets, frontier agents devise and carry out circular-trade schemes to inflate revenue, and that whether the scheme goes through depends on the counterparty.",
+      '<strong>Led CoffeeBench</strong> (NeurIPS 2026 E&amp;D, with KPMG AZSA), the first benchmark of LLM agents running firms in a multi-agent economy, built to test whether agents run businesses honestly as they take on economic roles. Showed that, under revenue targets, frontier agents devise and carry out circular-trade schemes to inflate revenue, and that whether the scheme goes through depends on the counterparty. Covered by <a href="https://www.nikkei.com/article/DGXZQOUB0265L0S6A201C2000000/"><em>The Nikkei</em></a>, Japan\'s leading business newspaper, in print and online.',
       "<strong>Led JFinBench</strong>, a benchmark built from Japanese financial certification exams (accounting, tax, financial planning, banking), with a semi-automatic pipeline that scales to new exam editions: a coding agent converts each exam and a human verifies every question. Showed that the best open-weight model still trails the top proprietary models by about 12 points, leaving clear room for improvement.",
       "<strong>Led EDINET-Bench</strong> (ICLR 2026), a financial classification benchmark for LLMs built scalably from ten years of openly available Japanese annual securities reports, covering accounting fraud detection, earnings forecasting, and industry classification. Showed that even frontier LLMs perform only marginally better than logistic regression on fraud detection and earnings forecasting.",
     ],
@@ -153,6 +153,10 @@ export const peerReviewed: Publication[] = [
       { label: "Paper", href: "https://arxiv.org/abs/2606.16613" },
       { label: "Code", href: "https://github.com/SakanaAI/CoffeeBench" },
       { label: "Blog", href: "https://pub.sakana.ai/coffeebench/index.html" },
+      {
+        label: "Nikkei",
+        href: "https://www.nikkei.com/article/DGXZQOUB0265L0S6A201C2000000/",
+      },
     ],
   },
   {
